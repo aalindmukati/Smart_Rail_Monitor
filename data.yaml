@@ -1,0 +1,9 @@
+path: .
+train: images/train
+val: images/valid
+test: images/test
+names:
+  0: normal_track
+  1: missing_fastener
+  2: rail_damage
+  3: track_obstruction
