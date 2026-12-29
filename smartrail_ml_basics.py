@@ -1,16 +1,16 @@
-from pathlib import Path
-import argparse 
-import yaml
-import random
+from pathlib import Path #! Handles file and directory paths
+import argparse #! Instructions given to a program
+import yaml #! Read Yaml file yaml (a human-readable data serialization standard commonly used for writing configuration files and transferring data between applications.)
+import random 
 import numpy as np
 import seaborn as sns
 import pandas as pd
 import matplotlib.pyplot as plt
-from PIL import Image
+from PIL import Image #! An image viewer 
 
 sns.set_themes(style='darkgrid',context='notebook')
 
-IMG_EXTS = {'.jpg','jpeg','.png','.bmp','.webp'}
+IMG_EXTS = {'.jpg','.jpeg','.png','.bmp','.webp'}
 
 # LOADING DATASET CONFIG
 
